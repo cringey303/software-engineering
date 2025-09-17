@@ -1,0 +1,5 @@
+*.o
+prog
+main
+**/.git
+**/.gitignore
